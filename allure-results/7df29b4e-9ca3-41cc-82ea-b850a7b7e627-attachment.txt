@@ -1,0 +1,103 @@
+Navigated to: https://automationexercise.com/
+ Clicked on: element
+Verify URL after clicking Products link
+ Passed - actual: "https://automationexercise.com/products" | expected: "/products" | type: endsWith
+ Hovered over: element
+Extracted text: "Blue Top"
+ Clicked on: element
+ Clicked on: element
+ Clicked on: element
+Verify URL after clicking Cart button
+ Passed - actual: "https://automationexercise.com/view_cart" | expected: "/view_cart" | type: endsWith
+ Clicked on: element
+ Clicked on: element
+ Clicked on:  Signup / Login
+Verify form title is correct
+ Passed - actual: "New User Signup!" | expected: "New User Signup!" | type: exact
+Typed "Shaik" into input
+Typed "shaikh307@example.com" into input
+ Clicked on: Signup Btn
+Verify form title is correct
+ Passed - actual: "ENTER ACCOUNT INFORMATION" | expected: "ENTER ACCOUNT INFORMATION" | type: exact
+ Clicked on: element
+Typed "password123" into input
+ Selected option "10" by label in: dropdown
+ Selected option "May" by label in: dropdown
+ Selected option "1990" by label in: dropdown
+ Clicked on: element
+ Clicked on: element
+Typed "Shaik" into input
+Typed "Shaik" into input
+Typed "Example Inc." into input
+Typed "123 Main St" into input
+Typed "Apt 4B" into input
+ Selected option "United States" by label in: dropdown
+Typed "California" into input
+Typed "Los Angeles" into input
+Typed "90001" into input
+Typed "1234567890" into input
+ Clicked on: Create Account Btn
+Verify account created title is correct
+ Passed - actual: "ACCOUNT CREATED!" | expected: "ACCOUNT CREATED!" | type: exact
+ Clicked on: Continue Btn
+Verify logged in username is correct
+ Passed - actual: "Logged in as Shaik" | expected: "Logged in as Shaik" | type: exact
+ Clicked on: element
+Verify URL after clicking Cart button
+ Passed - actual: "https://automationexercise.com/view_cart" | expected: "/view_cart" | type: endsWith
+ Clicked on: element
+ Found 8 elements:
+ Item 1: "YOUR DELIVERY ADDRESS"
+ Item 2: "Mr. Shaik Shaik"
+ Item 3: "Example Inc."
+ Item 4: "123 Main St"
+ Item 5: "Apt 4B"
+ Item 6: "Los Angeles California 90001"
+ Item 7: "United States"
+ Item 8: "1234567890"
+ Found 8 elements:
+ Item 1: "YOUR BILLING ADDRESS"
+ Item 2: "Mr. Shaik Shaik"
+ Item 3: "Example Inc."
+ Item 4: "123 Main St"
+ Item 5: "Apt 4B"
+ Item 6: "Los Angeles California 90001"
+ Item 7: "United States"
+ Item 8: "1234567890"
+[
+  'YOUR DELIVERY ADDRESS',
+  'Mr. Shaik Shaik',
+  'Example Inc.',
+  '123 Main St',
+  'Apt 4B',
+  'Los Angeles California 90001',
+  'United States',
+  '1234567890'
+]
+[
+  'YOUR BILLING ADDRESS',
+  'Mr. Shaik Shaik',
+  'Example Inc.',
+  '123 Main St',
+  'Apt 4B',
+  'Los Angeles California 90001',
+  'United States',
+  '1234567890'
+]
+ Found 1 elements:
+ Item 1: "Blue Top"
+Blue Top
+Extracted text: "1"
+Typed "Please deliver between 9 AM to 5 PM." into input
+ Clicked on: element
+Typed "John Doe" into input
+Typed "4111111111111111" into input
+Typed "123" into input
+Typed "12" into input
+Typed "2025" into input
+Verify order success message is displayed
+ Passed - actual: "Your order has been placed successfully!" | expected: "Your order has been placed successfully!" | type: contains
+ Clicked on: element
+ Clicked on: Delete Account Btn
+Verify account deleted title is correct
+ Passed - actual: "ACCOUNT DELETED!" | expected: "ACCOUNT DELETED!" | type: exact

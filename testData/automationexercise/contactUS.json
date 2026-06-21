@@ -1,0 +1,12 @@
+{
+  "siteUrl": "https://automationexercise.com/",
+  "formTitle": "GET IN TOUCH",
+  "nameBox": "Test User",
+  "emailBox": "testuser@example.com",
+  "subjectBox": "Test Subject",
+  "messageBox": "This is a test message.",
+  "filePath": "D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\text-data.txt",
+  "successMessage": "Success! Your details have been submitted successfully.",
+  "testCasesUrl": "https://automationexercise.com/test_cases",
+  "testCasesPageTitle": "TEST CASES"
+}

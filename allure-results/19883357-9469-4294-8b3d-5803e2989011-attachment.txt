@@ -1,0 +1,24 @@
+Navigated to: https://automationexercise.com/
+ Clicked on: element
+Verify URL after clicking Products link
+ Passed - actual: "https://automationexercise.com/products" | expected: "/products" | type: endsWith
+ Hovered over: element
+Extracted text: "Blue Top"
+ Clicked on: element
+ Clicked on: element
+ Clicked on: element
+Verify URL after clicking Cart button
+ Passed - actual: "https://automationexercise.com/view_cart" | expected: "/view_cart" | type: endsWith
+ Clicked on: element
+ Clicked on: element
+ Clicked on:  Signup / Login
+Verify form title is correct
+ Passed - actual: "New User Signup!" | expected: "New User Signup!" | type: exact
+Typed "Arif Shumon" into input
+Typed "arif123@example.com" into input
+ Clicked on: Signup Btn
+Verify form title is correct
+ Passed - actual: "ENTER ACCOUNT INFORMATION" | expected: "ENTER ACCOUNT INFORMATION" | type: exact
+ Clicked on: element
+Typed "password123" into input
+ Failed to select option "04" in: dropdown

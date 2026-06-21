@@ -1,0 +1,8 @@
+Navigated to: https://automationexercise.com/
+ Clicked on:  Signup / Login
+Verify text [exact]: "Login to your account"
+ Passed - actual: "Login to your account" | expected: "Login to your account" | type: exact
+Typed "arif123@example.com" into input
+Typed "password123" into input
+ Clicked on: Login Btn
+ Failed - actual: "Could not extract text" | expected: "Logged in as " | type: contains
