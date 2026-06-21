@@ -1,0 +1,1711 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\node_modules\\@playwright\\test\\cli.js",
+      "test"
+    ],
+    "configFile": "D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\playwright.config.ts",
+    "rootDir": "D:/SQA/playwright_test/Playwright-demo-prac-AI/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 2
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/SQA/playwright_test/Playwright-demo-prac-AI/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "D:/SQA/playwright_test/Playwright-demo-prac-AI/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 120000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "line",
+        null
+      ],
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "json-test-report.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "junit-test-report.xml"
+        }
+      ],
+      [
+        "D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\node_modules\\allure-playwright\\dist\\cjs\\index.js",
+        null
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.61.0",
+    "workers": 2,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "auth.spec.ts",
+      "file": "auth.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "User Registration",
+          "file": "auth.spec.ts",
+          "line": 8,
+          "column": 14,
+          "specs": [
+            {
+              "title": "should register a new user successfully",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 120472,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 120000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 120000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 120000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\Utilities\\utils.ts",
+                            "column": 11,
+                            "line": 204
+                          },
+                          "message": "Error:  Failed to select option \"04\" in: dropdown\n\n\u001b[90m   at \u001b[39m..\\Utilities\\utils.ts:204\n\n\u001b[0m \u001b[90m 202 |\u001b[39m     \u001b[36mconst\u001b[39m errorMsg \u001b[33m=\u001b[39m \u001b[32m` Failed to select option \"${value}\" in: ${name}`\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 203 |\u001b[39m     console\u001b[33m.\u001b[39mlog(errorMsg)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 204 |\u001b[39m     \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mError\u001b[39m(errorMsg)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 205 |\u001b[39m   }\n \u001b[90m 206 |\u001b[39m }\n \u001b[90m 207 |\u001b[39m\u001b[0m\n\u001b[2m    at Utils.selectOption (D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\Utilities\\utils.ts:204:11)\u001b[22m\n\u001b[2m    at D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\tests\\auth.spec.ts:22:9\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "Navigated to: https://automationexercise.com/\n"
+                        },
+                        {
+                          "text": " Clicked on: Sign Up Button/ Login Button\n"
+                        },
+                        {
+                          "text": "Verifying form title is correct\n"
+                        },
+                        {
+                          "text": " Passed - actual: \"New User Signup!\" | expected: \"New User Signup!\" | type: exact\n"
+                        },
+                        {
+                          "text": "Typed \"Arif Shumon\" into input\n"
+                        },
+                        {
+                          "text": "Typed \"arif1234@example.com\" into input\n"
+                        },
+                        {
+                          "text": " Clicked on: Signup Btn\n"
+                        },
+                        {
+                          "text": "Verify form title is correct\n"
+                        },
+                        {
+                          "text": " Passed - actual: \"ENTER ACCOUNT INFORMATION\" | expected: \"ENTER ACCOUNT INFORMATION\" | type: exact\n"
+                        },
+                        {
+                          "text": " Clicked on: element\n"
+                        },
+                        {
+                          "text": "Typed \"password1234\" into input\n"
+                        },
+                        {
+                          "text": " Failed to select option \"04\" in: dropdown\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-21T12:16:09.358Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\test-results\\auth-User-Registration-sho-05304-ter-a-new-user-successfully-chromium\\error-context.md"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "d748ac400d08b85935ef-d07a46ed8626a3aea71c",
+              "file": "auth.spec.ts",
+              "line": 13,
+              "column": 17
+            },
+            {
+              "title": "Login User with correct email and password",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "timedOut",
+                      "duration": 120476,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 120000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 120000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 120000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\Utilities\\utils.ts",
+                            "column": 53,
+                            "line": 76
+                          },
+                          "message": "Error: locator.innerText: Test timeout of 120000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.nav.navbar-nav> li:nth-child(10)')\u001b[22m\n\n\n\u001b[90m   at \u001b[39m..\\Utilities\\utils.ts:76\n\n\u001b[0m \u001b[90m 74 |\u001b[39m   \u001b[36mtry\u001b[39m {\n \u001b[90m 75 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 76 |\u001b[39m     \u001b[36mconst\u001b[39m actual \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mlocator(locator)\u001b[33m.\u001b[39minnerText()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 77 |\u001b[39m     console\u001b[33m.\u001b[39mlog(message \u001b[33m?\u001b[39m\u001b[33m?\u001b[39m \u001b[32m`Verify text [${type}]: \"${expected}\"`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 78 |\u001b[39m\n \u001b[90m 79 |\u001b[39m     \u001b[36mswitch\u001b[39m (type) {\u001b[0m\n\u001b[2m    at Utils.verifyText (D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\Utilities\\utils.ts:76:53)\u001b[22m\n\u001b[2m    at D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\tests\\auth.spec.ts:54:22\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "Navigated to: https://automationexercise.com/\n"
+                        },
+                        {
+                          "text": " Clicked on:  Signup / Login\n"
+                        },
+                        {
+                          "text": "Verify text [exact]: \"Login to your account\"\n"
+                        },
+                        {
+                          "text": " Passed - actual: \"Login to your account\" | expected: \"Login to your account\" | type: exact\n"
+                        },
+                        {
+                          "text": "Typed \"arif123@example.com\" into input\n"
+                        },
+                        {
+                          "text": "Typed \"password123\" into input\n"
+                        },
+                        {
+                          "text": " Clicked on: Login Btn\n"
+                        },
+                        {
+                          "text": " Failed - actual: \"Could not extract text\" | expected: \"Logged in as \" | type: contains\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-21T12:16:09.405Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\test-results\\auth-User-Registration-Log-73d9c--correct-email-and-password-chromium\\error-context.md"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "d748ac400d08b85935ef-ec8882c39e15941886b6",
+              "file": "auth.spec.ts",
+              "line": 47,
+              "column": 11
+            },
+            {
+              "title": "Login User with incorrect email and password",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6066,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Navigated to: https://automationexercise.com/\n"
+                        },
+                        {
+                          "text": " Clicked on:  Signup / Login\n"
+                        },
+                        {
+                          "text": "Verify text [exact]: \"Login to your account\"\n"
+                        },
+                        {
+                          "text": " Passed - actual: \"Login to your account\" | expected: \"Login to your account\" | type: exact\n"
+                        },
+                        {
+                          "text": "Typed \"wrongemail@gmail.com\" into input\n"
+                        },
+                        {
+                          "text": "Typed \"wrongpassword\" into input\n"
+                        },
+                        {
+                          "text": " Clicked on: Login Btn\n"
+                        },
+                        {
+                          "text": "Verify warning message is correct\n"
+                        },
+                        {
+                          "text": " Passed - actual: \"Your email or password is incorrect!\" | expected: \"Your email or password is incorrect!\" | type: exact\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-21T12:18:13.947Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d748ac400d08b85935ef-43c21f7be55ae00beee1",
+              "file": "auth.spec.ts",
+              "line": 59,
+              "column": 11
+            },
+            {
+              "title": "Logout User",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 1,
+                      "status": "timedOut",
+                      "duration": 120158,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 120000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 120000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 120000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\Utilities\\utils.ts",
+                            "column": 53,
+                            "line": 76
+                          },
+                          "message": "Error: locator.innerText: Test timeout of 120000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.nav.navbar-nav> li:nth-child(10)')\u001b[22m\n\n\n\u001b[90m   at \u001b[39m..\\Utilities\\utils.ts:76\n\n\u001b[0m \u001b[90m 74 |\u001b[39m   \u001b[36mtry\u001b[39m {\n \u001b[90m 75 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 76 |\u001b[39m     \u001b[36mconst\u001b[39m actual \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mlocator(locator)\u001b[33m.\u001b[39minnerText()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 77 |\u001b[39m     console\u001b[33m.\u001b[39mlog(message \u001b[33m?\u001b[39m\u001b[33m?\u001b[39m \u001b[32m`Verify text [${type}]: \"${expected}\"`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 78 |\u001b[39m\n \u001b[90m 79 |\u001b[39m     \u001b[36mswitch\u001b[39m (type) {\u001b[0m\n\u001b[2m    at Utils.verifyText (D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\Utilities\\utils.ts:76:53)\u001b[22m\n\u001b[2m    at D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\tests\\auth.spec.ts:75:22\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "Navigated to: https://automationexercise.com/\n"
+                        },
+                        {
+                          "text": " Clicked on:  Signup / Login\n"
+                        },
+                        {
+                          "text": "Verify text [exact]: \"Login to your account\"\n"
+                        },
+                        {
+                          "text": " Passed - actual: \"Login to your account\" | expected: \"Login to your account\" | type: exact\n"
+                        },
+                        {
+                          "text": "Typed \"arif123@example.com\" into input\n"
+                        },
+                        {
+                          "text": "Typed \"password123\" into input\n"
+                        },
+                        {
+                          "text": " Clicked on: Login Btn\n"
+                        },
+                        {
+                          "text": " Failed - actual: \"Could not extract text\" | expected: \"Logged in as \" | type: contains\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-21T12:18:13.978Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\test-results\\auth-User-Registration-Logout-User-chromium\\error-context.md"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "d748ac400d08b85935ef-294b52c99dc0e3dea5ad",
+              "file": "auth.spec.ts",
+              "line": 69,
+              "column": 11
+            },
+            {
+              "title": "Register User with existing email",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 120313,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 120000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 120000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 120000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\Utilities\\utils.ts",
+                            "column": 53,
+                            "line": 76
+                          },
+                          "message": "Error: locator.innerText: Test timeout of 120000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('p:has-text(\"Email Address already exist!\")')\u001b[22m\n\n\n\u001b[90m   at \u001b[39m..\\Utilities\\utils.ts:76\n\n\u001b[0m \u001b[90m 74 |\u001b[39m   \u001b[36mtry\u001b[39m {\n \u001b[90m 75 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 76 |\u001b[39m     \u001b[36mconst\u001b[39m actual \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mlocator(locator)\u001b[33m.\u001b[39minnerText()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 77 |\u001b[39m     console\u001b[33m.\u001b[39mlog(message \u001b[33m?\u001b[39m\u001b[33m?\u001b[39m \u001b[32m`Verify text [${type}]: \"${expected}\"`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 78 |\u001b[39m\n \u001b[90m 79 |\u001b[39m     \u001b[36mswitch\u001b[39m (type) {\u001b[0m\n\u001b[2m    at Utils.verifyText (D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\Utilities\\utils.ts:76:53)\u001b[22m\n\u001b[2m    at D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\tests\\auth.spec.ts:86:22\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "Navigated to: https://automationexercise.com/\n"
+                        },
+                        {
+                          "text": " Clicked on:  Signup / Login\n"
+                        },
+                        {
+                          "text": "Verify form title is correct\n"
+                        },
+                        {
+                          "text": " Passed - actual: \"New User Signup!\" | expected: \"New User Signup!\" | type: exact\n"
+                        },
+                        {
+                          "text": "Typed \"Arif Shumon\" into input\n"
+                        },
+                        {
+                          "text": "Typed \"arif123@example.com\" into input\n"
+                        },
+                        {
+                          "text": " Clicked on: Signup Btn\n"
+                        },
+                        {
+                          "text": " Failed - actual: \"Could not extract text\" | expected: \"Email Address already exist!\" | type: exact\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-21T12:18:20.678Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\test-results\\auth-User-Registration-Register-User-with-existing-email-chromium\\error-context.md"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "d748ac400d08b85935ef-c79e97f7398ddb6a3557",
+              "file": "auth.spec.ts",
+              "line": 80,
+              "column": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "cart&order.spec.ts",
+      "file": "cart&order.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Cart and Order Section Testing",
+          "file": "cart&order.spec.ts",
+          "line": 9,
+          "column": 10,
+          "specs": [
+            {
+              "title": "Add Products in Cart",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 8677,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Navigated to: https://automationexercise.com/\n"
+                        },
+                        {
+                          "text": " Clicked on: element\n"
+                        },
+                        {
+                          "text": "Verify URL after clicking Products link\n"
+                        },
+                        {
+                          "text": " Passed - actual: \"https://automationexercise.com/products\" | expected: \"/products\" | type: endsWith\n"
+                        },
+                        {
+                          "text": " Hovered over: element\n"
+                        },
+                        {
+                          "text": " Clicked on: element\n"
+                        },
+                        {
+                          "text": " Clicked on: element\n"
+                        },
+                        {
+                          "text": "Extracted text: \"Blue Top\"\n"
+                        },
+                        {
+                          "text": "Extracted text: \"Men Tshirt\"\n"
+                        },
+                        {
+                          "text": " Hovered over: element\n"
+                        },
+                        {
+                          "text": " Clicked on: element\n"
+                        },
+                        {
+                          "text": " Clicked on: element\n"
+                        },
+                        {
+                          "text": "Verify URL after clicking View Cart button\n"
+                        },
+                        {
+                          "text": " Passed - actual: \"https://automationexercise.com/view_cart\" | expected: \"/view_cart\" | type: endsWith\n"
+                        },
+                        {
+                          "text": " Found 2 elements:\n"
+                        },
+                        {
+                          "text": " Item 1: \"Blue Top\"\n"
+                        },
+                        {
+                          "text": " Item 2: \"Men Tshirt\"\n"
+                        },
+                        {
+                          "text": "[ \u001b[32m'Blue Top'\u001b[39m, \u001b[32m'Men Tshirt'\u001b[39m ]\n"
+                        },
+                        {
+                          "text": "[ \u001b[32m'Blue Top'\u001b[39m, \u001b[32m'Men Tshirt'\u001b[39m ]\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-21T12:20:17.144Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b9f3bc6f2832ceca5707-dfdccadbbb8b6fb55b58",
+              "file": "cart&order.spec.ts",
+              "line": 14,
+              "column": 11
+            },
+            {
+              "title": "Verify Product quantity in Cart",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 8475,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Navigated to: https://automationexercise.com/\n"
+                        },
+                        {
+                          "text": " Clicked on: element\n"
+                        },
+                        {
+                          "text": "Verify URL after clicking Products link\n"
+                        },
+                        {
+                          "text": " Passed - actual: \"https://automationexercise.com/products\" | expected: \"/products\" | type: endsWith\n"
+                        },
+                        {
+                          "text": " element is visible as expected\n"
+                        },
+                        {
+                          "text": " Clicked on: element\n"
+                        },
+                        {
+                          "text": "Extracted text: \"Stylish Dress\"\n"
+                        },
+                        {
+                          "text": "Typed \"4\" into input\n"
+                        },
+                        {
+                          "text": " Clicked on: element\n"
+                        },
+                        {
+                          "text": " Clicked on: element\n"
+                        },
+                        {
+                          "text": "Verify URL after clicking View Cart button\n"
+                        },
+                        {
+                          "text": " Passed - actual: \"https://automationexercise.com/view_cart\" | expected: \"/view_cart\" | type: endsWith\n"
+                        },
+                        {
+                          "text": " Found 1 elements:\n"
+                        },
+                        {
+                          "text": " Item 1: \"Stylish Dress\"\n"
+                        },
+                        {
+                          "text": "Stylish Dress\n"
+                        },
+                        {
+                          "text": "[ \u001b[32m'Stylish Dress'\u001b[39m ]\n"
+                        },
+                        {
+                          "text": "Extracted text: \"4\"\n"
+                        },
+                        {
+                          "text": "4\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-21T12:20:27.862Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b9f3bc6f2832ceca5707-d3684485bb5388022f38",
+              "file": "cart&order.spec.ts",
+              "line": 34,
+              "column": 11
+            },
+            {
+              "title": "Remove Products From Cart",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 8024,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Navigated to: https://automationexercise.com/\n"
+                        },
+                        {
+                          "text": " Clicked on: element\n"
+                        },
+                        {
+                          "text": "Verify URL after clicking Products link\n"
+                        },
+                        {
+                          "text": " Passed - actual: \"https://automationexercise.com/products\" | expected: \"/products\" | type: endsWith\n"
+                        },
+                        {
+                          "text": " element is visible as expected\n"
+                        },
+                        {
+                          "text": " Clicked on: element\n"
+                        },
+                        {
+                          "text": "Extracted text: \"Stylish Dress\"\n"
+                        },
+                        {
+                          "text": "Typed \"4\" into input\n"
+                        },
+                        {
+                          "text": " Clicked on: element\n"
+                        },
+                        {
+                          "text": " Clicked on: element\n"
+                        },
+                        {
+                          "text": "Verify URL after clicking View Cart button\n"
+                        },
+                        {
+                          "text": " Passed - actual: \"https://automationexercise.com/view_cart\" | expected: \"/view_cart\" | type: endsWith\n"
+                        },
+                        {
+                          "text": " Found 1 elements:\n"
+                        },
+                        {
+                          "text": " Item 1: \"Stylish Dress\"\n"
+                        },
+                        {
+                          "text": "Extracted text: \"4\"\n"
+                        },
+                        {
+                          "text": " Clicked on: element\n"
+                        },
+                        {
+                          "text": " element is visible as expected\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-21T12:20:26.414Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b9f3bc6f2832ceca5707-c8f6c6f99e3aa8ebd3b5",
+              "file": "cart&order.spec.ts",
+              "line": 56,
+              "column": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "contactUS.spec.ts",
+      "file": "contactUS.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Menu Testing",
+          "file": "contactUS.spec.ts",
+          "line": 8,
+          "column": 10,
+          "specs": [
+            {
+              "title": "Contact Us Form",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 8237,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Success! Your details have been submitted successfully.\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Success! Your details have been submitted successfully.\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\n    at Utils.verifyText (D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\Utilities\\utils.ts:81:31)\n    at D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\tests\\contactUS.spec.ts:24:9",
+                        "location": {
+                          "file": "D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\Utilities\\utils.ts",
+                          "column": 31,
+                          "line": 81
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39m..\\Utilities\\utils.ts:81\n\n\u001b[0m \u001b[90m 79 |\u001b[39m     \u001b[36mswitch\u001b[39m (type) {\n \u001b[90m 80 |\u001b[39m       \u001b[36mcase\u001b[39m \u001b[32m'exact'\u001b[39m\u001b[33m:\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 81 |\u001b[39m         expect(actual\u001b[33m.\u001b[39mtrim())\u001b[33m.\u001b[39mtoBe(expected)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 82 |\u001b[39m         \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 83 |\u001b[39m       \u001b[36mcase\u001b[39m \u001b[32m'contains'\u001b[39m\u001b[33m:\u001b[39m\n \u001b[90m 84 |\u001b[39m         expect(actual\u001b[33m.\u001b[39mtrim())\u001b[33m.\u001b[39mtoContain(expected)\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\Utilities\\utils.ts",
+                            "column": 31,
+                            "line": 81
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Success! Your details have been submitted successfully.\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\n\n\u001b[90m   at \u001b[39m..\\Utilities\\utils.ts:81\n\n\u001b[0m \u001b[90m 79 |\u001b[39m     \u001b[36mswitch\u001b[39m (type) {\n \u001b[90m 80 |\u001b[39m       \u001b[36mcase\u001b[39m \u001b[32m'exact'\u001b[39m\u001b[33m:\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 81 |\u001b[39m         expect(actual\u001b[33m.\u001b[39mtrim())\u001b[33m.\u001b[39mtoBe(expected)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 82 |\u001b[39m         \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 83 |\u001b[39m       \u001b[36mcase\u001b[39m \u001b[32m'contains'\u001b[39m\u001b[33m:\u001b[39m\n \u001b[90m 84 |\u001b[39m         expect(actual\u001b[33m.\u001b[39mtrim())\u001b[33m.\u001b[39mtoContain(expected)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at Utils.verifyText (D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\Utilities\\utils.ts:81:31)\u001b[22m\n\u001b[2m    at D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\tests\\contactUS.spec.ts:24:9\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "Navigated to: https://automationexercise.com/\n"
+                        },
+                        {
+                          "text": " Clicked on: Contact Us Btn\n"
+                        },
+                        {
+                          "text": "Verify form title is correct\n"
+                        },
+                        {
+                          "text": " Passed - actual: \"GET IN TOUCH\" | expected: \"GET IN TOUCH\" | type: exact\n"
+                        },
+                        {
+                          "text": "Typed \"Test User\" into input\n"
+                        },
+                        {
+                          "text": "Typed \"testuser@example.com\" into input\n"
+                        },
+                        {
+                          "text": "Typed \"Test Subject\" into input\n"
+                        },
+                        {
+                          "text": "Typed \"This is a test message.\" into input\n"
+                        },
+                        {
+                          "text": " Uploaded 1 file(s) to: file input\n"
+                        },
+                        {
+                          "text": "   📎 File 1: D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\text-data.txt\n"
+                        },
+                        {
+                          "text": " Clicked on: Submit Btn\n"
+                        },
+                        {
+                          "text": "Waiting for alert to be handled...\n"
+                        },
+                        {
+                          "text": " Wait complete: 2000ms\n"
+                        },
+                        {
+                          "text": "Verify success message is displayed\n"
+                        },
+                        {
+                          "text": " Failed - actual: \"\" | expected: \"Success! Your details have been submitted successfully.\" | type: exact\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-21T12:20:34.962Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\test-results\\contactUS-Menu-Testing-Contact-Us-Form-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\Utilities\\utils.ts",
+                        "column": 31,
+                        "line": 81
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "b5dea0ac5abc55223805-821613d241a0051d5a6c",
+              "file": "contactUS.spec.ts",
+              "line": 13,
+              "column": 11
+            },
+            {
+              "title": "Verify Test Cases Page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3221,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Navigated to: https://automationexercise.com/\n"
+                        },
+                        {
+                          "text": " Clicked on: element\n"
+                        },
+                        {
+                          "text": "Verify URL [exact]: \"https://automationexercise.com/test_cases\"\n"
+                        },
+                        {
+                          "text": " Passed - actual: \"https://automationexercise.com/test_cases\" | expected: \"https://automationexercise.com/test_cases\" | type: exact\n"
+                        },
+                        {
+                          "text": "Verify Test Cases page title is correct\n"
+                        },
+                        {
+                          "text": " Passed - actual: \"TEST CASES\" | expected: \"TEST CASES\" | type: exact\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-21T12:20:39.275Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b5dea0ac5abc55223805-dc2eaa444263cd21c05d",
+              "file": "contactUS.spec.ts",
+              "line": 28,
+              "column": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "form.spec.ts",
+      "file": "form.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Check Url",
+          "file": "form.spec.ts",
+          "line": 8,
+          "column": 10,
+          "specs": [
+            {
+              "title": "Validating Form Title",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1906,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Navigated to: https://www.testmuai.com/selenium-playground/ajax-form-submit-demo/\n"
+                        },
+                        {
+                          "text": "Verify text [exact]: \"Form Submit Demo\"\n"
+                        },
+                        {
+                          "text": " Passed - actual: \"Form Submit Demo\" | expected: \"Form Submit Demo\" | type: exact\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-21T12:20:42.601Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "db4f41bf4476c0fbb431-1ba043d0bc0fa2bf13c0",
+              "file": "form.spec.ts",
+              "line": 13,
+              "column": 11
+            },
+            {
+              "title": "Submitting Form",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 8819,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Navigated to: https://www.testmuai.com/selenium-playground/ajax-form-submit-demo/\n"
+                        },
+                        {
+                          "text": "Typed \"Arif Shumon\" into input\n"
+                        },
+                        {
+                          "text": "Typed \"Hello\" into input\n"
+                        },
+                        {
+                          "text": " Clicked on: Submit Btn\n"
+                        },
+                        {
+                          "text": " Waiting for 5000ms...\n"
+                        },
+                        {
+                          "text": " Wait complete: 5000ms\n"
+                        },
+                        {
+                          "text": "Extracted text: \"\"\n"
+                        },
+                        {
+                          "text": "Extracted success message: \"\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-21T12:20:48.673Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "db4f41bf4476c0fbb431-9e62f3f21aa2981af535",
+              "file": "form.spec.ts",
+              "line": 17,
+              "column": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "order.spec.ts",
+      "file": "order.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Order and Authentication Section Testing",
+          "file": "order.spec.ts",
+          "line": 12,
+          "column": 10,
+          "specs": [
+            {
+              "title": "Place Order: Register while Checkout",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 120191,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 120000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 120000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 120000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\Utilities\\utils.ts",
+                            "column": 11,
+                            "line": 204
+                          },
+                          "message": "Error:  Failed to select option \"04\" in: dropdown\n\n\u001b[90m   at \u001b[39m..\\Utilities\\utils.ts:204\n\n\u001b[0m \u001b[90m 202 |\u001b[39m     \u001b[36mconst\u001b[39m errorMsg \u001b[33m=\u001b[39m \u001b[32m` Failed to select option \"${value}\" in: ${name}`\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 203 |\u001b[39m     console\u001b[33m.\u001b[39mlog(errorMsg)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 204 |\u001b[39m     \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mError\u001b[39m(errorMsg)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 205 |\u001b[39m   }\n \u001b[90m 206 |\u001b[39m }\n \u001b[90m 207 |\u001b[39m\u001b[0m\n\u001b[2m    at Utils.selectOption (D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\Utilities\\utils.ts:204:11)\u001b[22m\n\u001b[2m    at D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\tests\\order.spec.ts:38:9\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "Navigated to: https://automationexercise.com/\n"
+                        },
+                        {
+                          "text": " Clicked on: element\n"
+                        },
+                        {
+                          "text": "Verify URL after clicking Products link\n"
+                        },
+                        {
+                          "text": " Passed - actual: \"https://automationexercise.com/products\" | expected: \"/products\" | type: endsWith\n"
+                        },
+                        {
+                          "text": " Hovered over: element\n"
+                        },
+                        {
+                          "text": "Extracted text: \"Blue Top\"\n"
+                        },
+                        {
+                          "text": " Clicked on: element\n"
+                        },
+                        {
+                          "text": " Clicked on: element\n"
+                        },
+                        {
+                          "text": " Clicked on: element\n"
+                        },
+                        {
+                          "text": "Verify URL after clicking Cart button\n"
+                        },
+                        {
+                          "text": " Passed - actual: \"https://automationexercise.com/view_cart\" | expected: \"/view_cart\" | type: endsWith\n"
+                        },
+                        {
+                          "text": " Clicked on: element\n"
+                        },
+                        {
+                          "text": " Clicked on: element\n"
+                        },
+                        {
+                          "text": " Clicked on:  Signup / Login\n"
+                        },
+                        {
+                          "text": "Verify form title is correct\n"
+                        },
+                        {
+                          "text": " Passed - actual: \"New User Signup!\" | expected: \"New User Signup!\" | type: exact\n"
+                        },
+                        {
+                          "text": "Typed \"Arif Shumon\" into input\n"
+                        },
+                        {
+                          "text": "Typed \"arif1234@example.com\" into input\n"
+                        },
+                        {
+                          "text": " Clicked on: Signup Btn\n"
+                        },
+                        {
+                          "text": "Verify form title is correct\n"
+                        },
+                        {
+                          "text": " Passed - actual: \"ENTER ACCOUNT INFORMATION\" | expected: \"ENTER ACCOUNT INFORMATION\" | type: exact\n"
+                        },
+                        {
+                          "text": " Clicked on: element\n"
+                        },
+                        {
+                          "text": "Typed \"password1234\" into input\n"
+                        },
+                        {
+                          "text": " Failed to select option \"04\" in: dropdown\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-21T12:20:44.725Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\test-results\\order-Order-and-Authentica-36c59-der-Register-while-Checkout-chromium\\error-context.md"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "85d1357294a106dff78a-78439f6dde53258dd75c",
+              "file": "order.spec.ts",
+              "line": 18,
+              "column": 11
+            },
+            {
+              "title": "Place Order: Register before Checkout",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 1,
+                      "status": "timedOut",
+                      "duration": 120216,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 120000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 120000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 120000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\Utilities\\utils.ts",
+                            "column": 11,
+                            "line": 204
+                          },
+                          "message": "Error:  Failed to select option \"04\" in: dropdown\n\n\u001b[90m   at \u001b[39m..\\Utilities\\utils.ts:204\n\n\u001b[0m \u001b[90m 202 |\u001b[39m     \u001b[36mconst\u001b[39m errorMsg \u001b[33m=\u001b[39m \u001b[32m` Failed to select option \"${value}\" in: ${name}`\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 203 |\u001b[39m     console\u001b[33m.\u001b[39mlog(errorMsg)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 204 |\u001b[39m     \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mError\u001b[39m(errorMsg)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 205 |\u001b[39m   }\n \u001b[90m 206 |\u001b[39m }\n \u001b[90m 207 |\u001b[39m\u001b[0m\n\u001b[2m    at Utils.selectOption (D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\Utilities\\utils.ts:204:11)\u001b[22m\n\u001b[2m    at D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\tests\\order.spec.ts:119:9\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "Navigated to: https://automationexercise.com/\n"
+                        },
+                        {
+                          "text": " Clicked on:  Signup / Login\n"
+                        },
+                        {
+                          "text": "Verify form title is correct\n"
+                        },
+                        {
+                          "text": " Passed - actual: \"New User Signup!\" | expected: \"New User Signup!\" | type: exact\n"
+                        },
+                        {
+                          "text": "Typed \"Arif Shumon\" into input\n"
+                        },
+                        {
+                          "text": "Typed \"arif1234@example.com\" into input\n"
+                        },
+                        {
+                          "text": " Clicked on: Signup Btn\n"
+                        },
+                        {
+                          "text": "Verify form title is correct\n"
+                        },
+                        {
+                          "text": " Passed - actual: \"ENTER ACCOUNT INFORMATION\" | expected: \"ENTER ACCOUNT INFORMATION\" | type: exact\n"
+                        },
+                        {
+                          "text": " Clicked on: element\n"
+                        },
+                        {
+                          "text": "Typed \"password1234\" into input\n"
+                        },
+                        {
+                          "text": " Failed to select option \"04\" in: dropdown\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-21T12:20:59.019Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\test-results\\order-Order-and-Authentica-b6916-er-Register-before-Checkout-chromium\\error-context.md"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "85d1357294a106dff78a-66430ad1cb35576f4bd4",
+              "file": "order.spec.ts",
+              "line": 109,
+              "column": 11
+            },
+            {
+              "title": "Place Order: Login before Checkout",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 120123,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 120000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 120000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 120000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\Utilities\\utils.ts",
+                            "column": 53,
+                            "line": 76
+                          },
+                          "message": "Error: locator.innerText: Test timeout of 120000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.nav.navbar-nav> li:nth-child(10)')\u001b[22m\n\n\n\u001b[90m   at \u001b[39m..\\Utilities\\utils.ts:76\n\n\u001b[0m \u001b[90m 74 |\u001b[39m   \u001b[36mtry\u001b[39m {\n \u001b[90m 75 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 76 |\u001b[39m     \u001b[36mconst\u001b[39m actual \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mlocator(locator)\u001b[33m.\u001b[39minnerText()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 77 |\u001b[39m     console\u001b[33m.\u001b[39mlog(message \u001b[33m?\u001b[39m\u001b[33m?\u001b[39m \u001b[32m`Verify text [${type}]: \"${expected}\"`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 78 |\u001b[39m\n \u001b[90m 79 |\u001b[39m     \u001b[36mswitch\u001b[39m (type) {\u001b[0m\n\u001b[2m    at Utils.verifyText (D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\Utilities\\utils.ts:76:53)\u001b[22m\n\u001b[2m    at D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\tests\\order.spec.ts:203:22\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "Navigated to: https://automationexercise.com/\n"
+                        },
+                        {
+                          "text": " Clicked on:  Signup / Login\n"
+                        },
+                        {
+                          "text": "Verify text [exact]: \"Login to your account\"\n"
+                        },
+                        {
+                          "text": " Passed - actual: \"Login to your account\" | expected: \"Login to your account\" | type: exact\n"
+                        },
+                        {
+                          "text": "Typed \"arif123@example.com\" into input\n"
+                        },
+                        {
+                          "text": "Typed \"password123\" into input\n"
+                        },
+                        {
+                          "text": " Clicked on: Login Btn\n"
+                        },
+                        {
+                          "text": " Failed - actual: \"Could not extract text\" | expected: \"Logged in as \" | type: contains\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-21T12:22:46.936Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\SQA\\playwright_test\\Playwright-demo-prac-AI\\test-results\\order-Order-and-Authentica-c1cc0-Order-Login-before-Checkout-chromium\\error-context.md"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "85d1357294a106dff78a-771b3c2e412790982245",
+              "file": "order.spec.ts",
+              "line": 196,
+              "column": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "product.spec.ts",
+      "file": "product.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Product Section Testing",
+          "file": "product.spec.ts",
+          "line": 9,
+          "column": 10,
+          "specs": [
+            {
+              "title": "Verify All Products and product detail page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 5092,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Navigated to: https://automationexercise.com/\n"
+                        },
+                        {
+                          "text": " Clicked on: element\n"
+                        },
+                        {
+                          "text": "Verify URL after clicking Products link\n"
+                        },
+                        {
+                          "text": " Passed - actual: \"https://automationexercise.com/products\" | expected: \"/products\" | type: endsWith\n"
+                        },
+                        {
+                          "text": " element is visible as expected\n"
+                        },
+                        {
+                          "text": " Clicked on: element\n"
+                        },
+                        {
+                          "text": " element is visible as expected\n"
+                        },
+                        {
+                          "text": "Verify text [startsWith]: \"Rs.\"\n"
+                        },
+                        {
+                          "text": " Passed - actual: \"Rs. 500\" | expected: \"Rs.\" | type: startsWith\n"
+                        },
+                        {
+                          "text": "Verify text [startsWith]: \"Category\"\n"
+                        },
+                        {
+                          "text": " Passed - actual: \"Category: Women > Tops\" | expected: \"Category\" | type: startsWith\n"
+                        },
+                        {
+                          "text": "Verify text [startsWith]: \"Availability\"\n"
+                        },
+                        {
+                          "text": " Passed - actual: \"Availability: In Stock\" | expected: \"Availability\" | type: startsWith\n"
+                        },
+                        {
+                          "text": "Verify text [startsWith]: \"Condition\"\n"
+                        },
+                        {
+                          "text": " Passed - actual: \"Condition: New\" | expected: \"Condition\" | type: startsWith\n"
+                        },
+                        {
+                          "text": "Verify text [startsWith]: \"Brand\"\n"
+                        },
+                        {
+                          "text": " Passed - actual: \"Brand: Polo\" | expected: \"Brand\" | type: startsWith\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-21T12:23:01.522Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2fa8ab87beca8e7f39ce-b090972c5a150fbae596",
+              "file": "product.spec.ts",
+              "line": 14,
+              "column": 11
+            },
+            {
+              "title": "Search Product",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 4096,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Navigated to: https://automationexercise.com/\n"
+                        },
+                        {
+                          "text": " Clicked on: element\n"
+                        },
+                        {
+                          "text": "Verify URL after clicking Products link\n"
+                        },
+                        {
+                          "text": " Passed - actual: \"https://automationexercise.com/products\" | expected: \"/products\" | type: endsWith\n"
+                        },
+                        {
+                          "text": " element is visible as expected\n"
+                        },
+                        {
+                          "text": "Typed \"Winter Top\" into input\n"
+                        },
+                        {
+                          "text": " Clicked on: element\n"
+                        },
+                        {
+                          "text": "Verify text [exact]: \"SEARCHED PRODUCTS\"\n"
+                        },
+                        {
+                          "text": " Passed - actual: \"SEARCHED PRODUCTS\" | expected: \"SEARCHED PRODUCTS\" | type: exact\n"
+                        },
+                        {
+                          "text": " Found 1 elements:\n"
+                        },
+                        {
+                          "text": " Item 1: \"Winter Top\"\n"
+                        },
+                        {
+                          "text": "Search Result Titles: [ \u001b[32m'Winter Top'\u001b[39m ]\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-21T12:23:07.194Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2fa8ab87beca8e7f39ce-305bab9a223931b9df09",
+              "file": "product.spec.ts",
+              "line": 29,
+              "column": 11
+            },
+            {
+              "title": "Verify Subscription in home page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 2049,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Navigated to: https://automationexercise.com/\n"
+                        },
+                        {
+                          "text": "Verify text [exact]: \"SUBSCRIPTION\"\n"
+                        },
+                        {
+                          "text": " Passed - actual: \"SUBSCRIPTION\" | expected: \"SUBSCRIPTION\" | type: exact\n"
+                        },
+                        {
+                          "text": "Typed \"test@example.com\" into input\n"
+                        },
+                        {
+                          "text": " Clicked on: element\n"
+                        },
+                        {
+                          "text": " element is visible as expected\n"
+                        },
+                        {
+                          "text": "Verify text [exact]: \"You have been successfully subscribed!\"\n"
+                        },
+                        {
+                          "text": " Passed - actual: \"You have been successfully subscribed!\" | expected: \"You have been successfully subscribed!\" | type: exact\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-21T12:23:11.380Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2fa8ab87beca8e7f39ce-30b90ce3fee85242d693",
+              "file": "product.spec.ts",
+              "line": 48,
+              "column": 11
+            },
+            {
+              "title": "Verify Subscription in Cart page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 3371,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Navigated to: https://automationexercise.com/\n"
+                        },
+                        {
+                          "text": " Clicked on: element\n"
+                        },
+                        {
+                          "text": "Verify URL after clicking Cart button\n"
+                        },
+                        {
+                          "text": " Passed - actual: \"https://automationexercise.com/view_cart\" | expected: \"/view_cart\" | type: endsWith\n"
+                        },
+                        {
+                          "text": "Verify text [exact]: \"SUBSCRIPTION\"\n"
+                        },
+                        {
+                          "text": " Passed - actual: \"SUBSCRIPTION\" | expected: \"SUBSCRIPTION\" | type: exact\n"
+                        },
+                        {
+                          "text": "Typed \"test@example.com\" into input\n"
+                        },
+                        {
+                          "text": " Clicked on: element\n"
+                        },
+                        {
+                          "text": " element is visible as expected\n"
+                        },
+                        {
+                          "text": "Verify text [exact]: \"You have been successfully subscribed!\"\n"
+                        },
+                        {
+                          "text": " Passed - actual: \"You have been successfully subscribed!\" | expected: \"You have been successfully subscribed!\" | type: exact\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-21T12:23:13.517Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2fa8ab87beca8e7f39ce-d0d7df8bb5355bbb360d",
+              "file": "product.spec.ts",
+              "line": 60,
+              "column": 11
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-06-21T12:16:06.641Z",
+    "duration": 521298.292,
+    "expected": 11,
+    "skipped": 0,
+    "unexpected": 8,
+    "flaky": 0
+  }
+}

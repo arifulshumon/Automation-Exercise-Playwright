@@ -1,0 +1,537 @@
+<testsuites id="" name="" tests="19" failures="1" skipped="0" errors="7" time="521.2982920000001">
+<testsuite name="auth.spec.ts" timestamp="2026-06-21T12:16:07.108Z" hostname="chromium" tests="5" failures="0" skipped="0" time="487.485" errors="4">
+<testcase name="User Registration › should register a new user successfully" classname="auth.spec.ts" time="120.472">
+<system-out>
+<![CDATA[Navigated to: https://automationexercise.com/
+ Clicked on: Sign Up Button/ Login Button
+Verifying form title is correct
+ Passed - actual: "New User Signup!" | expected: "New User Signup!" | type: exact
+Typed "Arif Shumon" into input
+Typed "arif1234@example.com" into input
+ Clicked on: Signup Btn
+Verify form title is correct
+ Passed - actual: "ENTER ACCOUNT INFORMATION" | expected: "ENTER ACCOUNT INFORMATION" | type: exact
+ Clicked on: element
+Typed "password1234" into input
+ Failed to select option "04" in: dropdown
+
+[[ATTACHMENT|test-results\auth-User-Registration-sho-05304-ter-a-new-user-successfully-chromium\error-context.md]]
+]]>
+</system-out>
+<error message="Test timeout of 120000ms exceeded." type="Error">
+<![CDATA[  [chromium] › auth.spec.ts:13:17 › User Registration › should register a new user successfully ────
+
+    Test timeout of 120000ms exceeded.
+
+    Error:  Failed to select option "04" in: dropdown
+
+       at ..\Utilities\utils.ts:204
+
+      202 |     const errorMsg = ` Failed to select option "${value}" in: ${name}`;
+      203 |     console.log(errorMsg);
+    > 204 |     throw new Error(errorMsg);
+          |           ^
+      205 |   }
+      206 | }
+      207 |
+        at Utils.selectOption (D:\SQA\playwright_test\Playwright-demo-prac-AI\Utilities\utils.ts:204:11)
+        at D:\SQA\playwright_test\Playwright-demo-prac-AI\tests\auth.spec.ts:22:9
+
+    Error Context: ..\test-results\auth-User-Registration-sho-05304-ter-a-new-user-successfully-chromium\error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="User Registration › Login User with correct email and password" classname="auth.spec.ts" time="120.476">
+<system-out>
+<![CDATA[Navigated to: https://automationexercise.com/
+ Clicked on:  Signup / Login
+Verify text [exact]: "Login to your account"
+ Passed - actual: "Login to your account" | expected: "Login to your account" | type: exact
+Typed "arif123@example.com" into input
+Typed "password123" into input
+ Clicked on: Login Btn
+ Failed - actual: "Could not extract text" | expected: "Logged in as " | type: contains
+
+[[ATTACHMENT|test-results\auth-User-Registration-Log-73d9c--correct-email-and-password-chromium\error-context.md]]
+]]>
+</system-out>
+<error message="Test timeout of 120000ms exceeded." type="Error">
+<![CDATA[  [chromium] › auth.spec.ts:47:11 › User Registration › Login User with correct email and password ─
+
+    Test timeout of 120000ms exceeded.
+
+    Error: locator.innerText: Test timeout of 120000ms exceeded.
+    Call log:
+      - waiting for locator('.nav.navbar-nav> li:nth-child(10)')
+
+
+       at ..\Utilities\utils.ts:76
+
+      74 |   try {
+      75 |
+    > 76 |     const actual = await this.page.locator(locator).innerText();
+         |                                                     ^
+      77 |     console.log(message ?? `Verify text [${type}]: "${expected}"`);
+      78 |
+      79 |     switch (type) {
+        at Utils.verifyText (D:\SQA\playwright_test\Playwright-demo-prac-AI\Utilities\utils.ts:76:53)
+        at D:\SQA\playwright_test\Playwright-demo-prac-AI\tests\auth.spec.ts:54:22
+
+    Error Context: ..\test-results\auth-User-Registration-Log-73d9c--correct-email-and-password-chromium\error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="User Registration › Login User with incorrect email and password" classname="auth.spec.ts" time="6.066">
+<system-out>
+<![CDATA[Navigated to: https://automationexercise.com/
+ Clicked on:  Signup / Login
+Verify text [exact]: "Login to your account"
+ Passed - actual: "Login to your account" | expected: "Login to your account" | type: exact
+Typed "wrongemail@gmail.com" into input
+Typed "wrongpassword" into input
+ Clicked on: Login Btn
+Verify warning message is correct
+ Passed - actual: "Your email or password is incorrect!" | expected: "Your email or password is incorrect!" | type: exact
+]]>
+</system-out>
+</testcase>
+<testcase name="User Registration › Logout User" classname="auth.spec.ts" time="120.158">
+<system-out>
+<![CDATA[Navigated to: https://automationexercise.com/
+ Clicked on:  Signup / Login
+Verify text [exact]: "Login to your account"
+ Passed - actual: "Login to your account" | expected: "Login to your account" | type: exact
+Typed "arif123@example.com" into input
+Typed "password123" into input
+ Clicked on: Login Btn
+ Failed - actual: "Could not extract text" | expected: "Logged in as " | type: contains
+
+[[ATTACHMENT|test-results\auth-User-Registration-Logout-User-chromium\error-context.md]]
+]]>
+</system-out>
+<error message="Test timeout of 120000ms exceeded." type="Error">
+<![CDATA[  [chromium] › auth.spec.ts:69:11 › User Registration › Logout User ────────────────────────────────
+
+    Test timeout of 120000ms exceeded.
+
+    Error: locator.innerText: Test timeout of 120000ms exceeded.
+    Call log:
+      - waiting for locator('.nav.navbar-nav> li:nth-child(10)')
+
+
+       at ..\Utilities\utils.ts:76
+
+      74 |   try {
+      75 |
+    > 76 |     const actual = await this.page.locator(locator).innerText();
+         |                                                     ^
+      77 |     console.log(message ?? `Verify text [${type}]: "${expected}"`);
+      78 |
+      79 |     switch (type) {
+        at Utils.verifyText (D:\SQA\playwright_test\Playwright-demo-prac-AI\Utilities\utils.ts:76:53)
+        at D:\SQA\playwright_test\Playwright-demo-prac-AI\tests\auth.spec.ts:75:22
+
+    Error Context: ..\test-results\auth-User-Registration-Logout-User-chromium\error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="User Registration › Register User with existing email" classname="auth.spec.ts" time="120.313">
+<system-out>
+<![CDATA[Navigated to: https://automationexercise.com/
+ Clicked on:  Signup / Login
+Verify form title is correct
+ Passed - actual: "New User Signup!" | expected: "New User Signup!" | type: exact
+Typed "Arif Shumon" into input
+Typed "arif123@example.com" into input
+ Clicked on: Signup Btn
+ Failed - actual: "Could not extract text" | expected: "Email Address already exist!" | type: exact
+
+[[ATTACHMENT|test-results\auth-User-Registration-Register-User-with-existing-email-chromium\error-context.md]]
+]]>
+</system-out>
+<error message="Test timeout of 120000ms exceeded." type="Error">
+<![CDATA[  [chromium] › auth.spec.ts:80:11 › User Registration › Register User with existing email ──────────
+
+    Test timeout of 120000ms exceeded.
+
+    Error: locator.innerText: Test timeout of 120000ms exceeded.
+    Call log:
+      - waiting for locator('p:has-text("Email Address already exist!")')
+
+
+       at ..\Utilities\utils.ts:76
+
+      74 |   try {
+      75 |
+    > 76 |     const actual = await this.page.locator(locator).innerText();
+         |                                                     ^
+      77 |     console.log(message ?? `Verify text [${type}]: "${expected}"`);
+      78 |
+      79 |     switch (type) {
+        at Utils.verifyText (D:\SQA\playwright_test\Playwright-demo-prac-AI\Utilities\utils.ts:76:53)
+        at D:\SQA\playwright_test\Playwright-demo-prac-AI\tests\auth.spec.ts:86:22
+
+    Error Context: ..\test-results\auth-User-Registration-Register-User-with-existing-email-chromium\error-context.md
+]]>
+</error>
+</testcase>
+</testsuite>
+<testsuite name="cart&amp;order.spec.ts" timestamp="2026-06-21T12:16:07.108Z" hostname="chromium" tests="3" failures="0" skipped="0" time="25.176" errors="0">
+<testcase name="Cart and Order Section Testing › Add Products in Cart" classname="cart&amp;order.spec.ts" time="8.677">
+<system-out>
+<![CDATA[Navigated to: https://automationexercise.com/
+ Clicked on: element
+Verify URL after clicking Products link
+ Passed - actual: "https://automationexercise.com/products" | expected: "/products" | type: endsWith
+ Hovered over: element
+ Clicked on: element
+ Clicked on: element
+Extracted text: "Blue Top"
+Extracted text: "Men Tshirt"
+ Hovered over: element
+ Clicked on: element
+ Clicked on: element
+Verify URL after clicking View Cart button
+ Passed - actual: "https://automationexercise.com/view_cart" | expected: "/view_cart" | type: endsWith
+ Found 2 elements:
+ Item 1: "Blue Top"
+ Item 2: "Men Tshirt"
+[ [32m'Blue Top'[39m, [32m'Men Tshirt'[39m ]
+[ [32m'Blue Top'[39m, [32m'Men Tshirt'[39m ]
+]]>
+</system-out>
+</testcase>
+<testcase name="Cart and Order Section Testing › Verify Product quantity in Cart" classname="cart&amp;order.spec.ts" time="8.475">
+<system-out>
+<![CDATA[Navigated to: https://automationexercise.com/
+ Clicked on: element
+Verify URL after clicking Products link
+ Passed - actual: "https://automationexercise.com/products" | expected: "/products" | type: endsWith
+ element is visible as expected
+ Clicked on: element
+Extracted text: "Stylish Dress"
+Typed "4" into input
+ Clicked on: element
+ Clicked on: element
+Verify URL after clicking View Cart button
+ Passed - actual: "https://automationexercise.com/view_cart" | expected: "/view_cart" | type: endsWith
+ Found 1 elements:
+ Item 1: "Stylish Dress"
+Stylish Dress
+[ [32m'Stylish Dress'[39m ]
+Extracted text: "4"
+4
+]]>
+</system-out>
+</testcase>
+<testcase name="Cart and Order Section Testing › Remove Products From Cart" classname="cart&amp;order.spec.ts" time="8.024">
+<system-out>
+<![CDATA[Navigated to: https://automationexercise.com/
+ Clicked on: element
+Verify URL after clicking Products link
+ Passed - actual: "https://automationexercise.com/products" | expected: "/products" | type: endsWith
+ element is visible as expected
+ Clicked on: element
+Extracted text: "Stylish Dress"
+Typed "4" into input
+ Clicked on: element
+ Clicked on: element
+Verify URL after clicking View Cart button
+ Passed - actual: "https://automationexercise.com/view_cart" | expected: "/view_cart" | type: endsWith
+ Found 1 elements:
+ Item 1: "Stylish Dress"
+Extracted text: "4"
+ Clicked on: element
+ element is visible as expected
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="contactUS.spec.ts" timestamp="2026-06-21T12:16:07.108Z" hostname="chromium" tests="2" failures="1" skipped="0" time="11.458" errors="0">
+<testcase name="Menu Testing › Contact Us Form" classname="contactUS.spec.ts" time="8.237">
+<system-out>
+<![CDATA[Navigated to: https://automationexercise.com/
+ Clicked on: Contact Us Btn
+Verify form title is correct
+ Passed - actual: "GET IN TOUCH" | expected: "GET IN TOUCH" | type: exact
+Typed "Test User" into input
+Typed "testuser@example.com" into input
+Typed "Test Subject" into input
+Typed "This is a test message." into input
+ Uploaded 1 file(s) to: file input
+   📎 File 1: D:\SQA\playwright_test\Playwright-demo-prac-AI\text-data.txt
+ Clicked on: Submit Btn
+Waiting for alert to be handled...
+ Wait complete: 2000ms
+Verify success message is displayed
+ Failed - actual: "" | expected: "Success! Your details have been submitted successfully." | type: exact
+
+[[ATTACHMENT|test-results\contactUS-Menu-Testing-Contact-Us-Form-chromium\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(received).toBe(expected) // Object.is equality" type="expect.toBe">
+<![CDATA[  [chromium] › contactUS.spec.ts:13:11 › Menu Testing › Contact Us Form ────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "Success! Your details have been submitted successfully."
+    Received: ""
+
+       at ..\Utilities\utils.ts:81
+
+      79 |     switch (type) {
+      80 |       case 'exact':
+    > 81 |         expect(actual.trim()).toBe(expected);
+         |                               ^
+      82 |         break;
+      83 |       case 'contains':
+      84 |         expect(actual.trim()).toContain(expected);
+        at Utils.verifyText (D:\SQA\playwright_test\Playwright-demo-prac-AI\Utilities\utils.ts:81:31)
+        at D:\SQA\playwright_test\Playwright-demo-prac-AI\tests\contactUS.spec.ts:24:9
+
+    Error Context: ..\test-results\contactUS-Menu-Testing-Contact-Us-Form-chromium\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="Menu Testing › Verify Test Cases Page" classname="contactUS.spec.ts" time="3.221">
+<system-out>
+<![CDATA[Navigated to: https://automationexercise.com/
+ Clicked on: element
+Verify URL [exact]: "https://automationexercise.com/test_cases"
+ Passed - actual: "https://automationexercise.com/test_cases" | expected: "https://automationexercise.com/test_cases" | type: exact
+Verify Test Cases page title is correct
+ Passed - actual: "TEST CASES" | expected: "TEST CASES" | type: exact
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="form.spec.ts" timestamp="2026-06-21T12:16:07.108Z" hostname="chromium" tests="2" failures="0" skipped="0" time="10.725" errors="0">
+<testcase name="Check Url › Validating Form Title" classname="form.spec.ts" time="1.906">
+<system-out>
+<![CDATA[Navigated to: https://www.testmuai.com/selenium-playground/ajax-form-submit-demo/
+Verify text [exact]: "Form Submit Demo"
+ Passed - actual: "Form Submit Demo" | expected: "Form Submit Demo" | type: exact
+]]>
+</system-out>
+</testcase>
+<testcase name="Check Url › Submitting Form" classname="form.spec.ts" time="8.819">
+<system-out>
+<![CDATA[Navigated to: https://www.testmuai.com/selenium-playground/ajax-form-submit-demo/
+Typed "Arif Shumon" into input
+Typed "Hello" into input
+ Clicked on: Submit Btn
+ Waiting for 5000ms...
+ Wait complete: 5000ms
+Extracted text: ""
+Extracted success message: ""
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="order.spec.ts" timestamp="2026-06-21T12:16:07.108Z" hostname="chromium" tests="3" failures="0" skipped="0" time="360.53" errors="3">
+<testcase name="Order and Authentication Section Testing › Place Order: Register while Checkout" classname="order.spec.ts" time="120.191">
+<system-out>
+<![CDATA[Navigated to: https://automationexercise.com/
+ Clicked on: element
+Verify URL after clicking Products link
+ Passed - actual: "https://automationexercise.com/products" | expected: "/products" | type: endsWith
+ Hovered over: element
+Extracted text: "Blue Top"
+ Clicked on: element
+ Clicked on: element
+ Clicked on: element
+Verify URL after clicking Cart button
+ Passed - actual: "https://automationexercise.com/view_cart" | expected: "/view_cart" | type: endsWith
+ Clicked on: element
+ Clicked on: element
+ Clicked on:  Signup / Login
+Verify form title is correct
+ Passed - actual: "New User Signup!" | expected: "New User Signup!" | type: exact
+Typed "Arif Shumon" into input
+Typed "arif1234@example.com" into input
+ Clicked on: Signup Btn
+Verify form title is correct
+ Passed - actual: "ENTER ACCOUNT INFORMATION" | expected: "ENTER ACCOUNT INFORMATION" | type: exact
+ Clicked on: element
+Typed "password1234" into input
+ Failed to select option "04" in: dropdown
+
+[[ATTACHMENT|test-results\order-Order-and-Authentica-36c59-der-Register-while-Checkout-chromium\error-context.md]]
+]]>
+</system-out>
+<error message="Test timeout of 120000ms exceeded." type="Error">
+<![CDATA[  [chromium] › order.spec.ts:18:11 › Order and Authentication Section Testing › Place Order: Register while Checkout 
+
+    Test timeout of 120000ms exceeded.
+
+    Error:  Failed to select option "04" in: dropdown
+
+       at ..\Utilities\utils.ts:204
+
+      202 |     const errorMsg = ` Failed to select option "${value}" in: ${name}`;
+      203 |     console.log(errorMsg);
+    > 204 |     throw new Error(errorMsg);
+          |           ^
+      205 |   }
+      206 | }
+      207 |
+        at Utils.selectOption (D:\SQA\playwright_test\Playwright-demo-prac-AI\Utilities\utils.ts:204:11)
+        at D:\SQA\playwright_test\Playwright-demo-prac-AI\tests\order.spec.ts:38:9
+
+    Error Context: ..\test-results\order-Order-and-Authentica-36c59-der-Register-while-Checkout-chromium\error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Order and Authentication Section Testing › Place Order: Register before Checkout" classname="order.spec.ts" time="120.216">
+<system-out>
+<![CDATA[Navigated to: https://automationexercise.com/
+ Clicked on:  Signup / Login
+Verify form title is correct
+ Passed - actual: "New User Signup!" | expected: "New User Signup!" | type: exact
+Typed "Arif Shumon" into input
+Typed "arif1234@example.com" into input
+ Clicked on: Signup Btn
+Verify form title is correct
+ Passed - actual: "ENTER ACCOUNT INFORMATION" | expected: "ENTER ACCOUNT INFORMATION" | type: exact
+ Clicked on: element
+Typed "password1234" into input
+ Failed to select option "04" in: dropdown
+
+[[ATTACHMENT|test-results\order-Order-and-Authentica-b6916-er-Register-before-Checkout-chromium\error-context.md]]
+]]>
+</system-out>
+<error message="Test timeout of 120000ms exceeded." type="Error">
+<![CDATA[  [chromium] › order.spec.ts:109:11 › Order and Authentication Section Testing › Place Order: Register before Checkout 
+
+    Test timeout of 120000ms exceeded.
+
+    Error:  Failed to select option "04" in: dropdown
+
+       at ..\Utilities\utils.ts:204
+
+      202 |     const errorMsg = ` Failed to select option "${value}" in: ${name}`;
+      203 |     console.log(errorMsg);
+    > 204 |     throw new Error(errorMsg);
+          |           ^
+      205 |   }
+      206 | }
+      207 |
+        at Utils.selectOption (D:\SQA\playwright_test\Playwright-demo-prac-AI\Utilities\utils.ts:204:11)
+        at D:\SQA\playwright_test\Playwright-demo-prac-AI\tests\order.spec.ts:119:9
+
+    Error Context: ..\test-results\order-Order-and-Authentica-b6916-er-Register-before-Checkout-chromium\error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Order and Authentication Section Testing › Place Order: Login before Checkout" classname="order.spec.ts" time="120.123">
+<system-out>
+<![CDATA[Navigated to: https://automationexercise.com/
+ Clicked on:  Signup / Login
+Verify text [exact]: "Login to your account"
+ Passed - actual: "Login to your account" | expected: "Login to your account" | type: exact
+Typed "arif123@example.com" into input
+Typed "password123" into input
+ Clicked on: Login Btn
+ Failed - actual: "Could not extract text" | expected: "Logged in as " | type: contains
+
+[[ATTACHMENT|test-results\order-Order-and-Authentica-c1cc0-Order-Login-before-Checkout-chromium\error-context.md]]
+]]>
+</system-out>
+<error message="Test timeout of 120000ms exceeded." type="Error">
+<![CDATA[  [chromium] › order.spec.ts:196:11 › Order and Authentication Section Testing › Place Order: Login before Checkout 
+
+    Test timeout of 120000ms exceeded.
+
+    Error: locator.innerText: Test timeout of 120000ms exceeded.
+    Call log:
+      - waiting for locator('.nav.navbar-nav> li:nth-child(10)')
+
+
+       at ..\Utilities\utils.ts:76
+
+      74 |   try {
+      75 |
+    > 76 |     const actual = await this.page.locator(locator).innerText();
+         |                                                     ^
+      77 |     console.log(message ?? `Verify text [${type}]: "${expected}"`);
+      78 |
+      79 |     switch (type) {
+        at Utils.verifyText (D:\SQA\playwright_test\Playwright-demo-prac-AI\Utilities\utils.ts:76:53)
+        at D:\SQA\playwright_test\Playwright-demo-prac-AI\tests\order.spec.ts:203:22
+
+    Error Context: ..\test-results\order-Order-and-Authentica-c1cc0-Order-Login-before-Checkout-chromium\error-context.md
+]]>
+</error>
+</testcase>
+</testsuite>
+<testsuite name="product.spec.ts" timestamp="2026-06-21T12:16:07.108Z" hostname="chromium" tests="4" failures="0" skipped="0" time="14.608" errors="0">
+<testcase name="Product Section Testing › Verify All Products and product detail page" classname="product.spec.ts" time="5.092">
+<system-out>
+<![CDATA[Navigated to: https://automationexercise.com/
+ Clicked on: element
+Verify URL after clicking Products link
+ Passed - actual: "https://automationexercise.com/products" | expected: "/products" | type: endsWith
+ element is visible as expected
+ Clicked on: element
+ element is visible as expected
+Verify text [startsWith]: "Rs."
+ Passed - actual: "Rs. 500" | expected: "Rs." | type: startsWith
+Verify text [startsWith]: "Category"
+ Passed - actual: "Category: Women > Tops" | expected: "Category" | type: startsWith
+Verify text [startsWith]: "Availability"
+ Passed - actual: "Availability: In Stock" | expected: "Availability" | type: startsWith
+Verify text [startsWith]: "Condition"
+ Passed - actual: "Condition: New" | expected: "Condition" | type: startsWith
+Verify text [startsWith]: "Brand"
+ Passed - actual: "Brand: Polo" | expected: "Brand" | type: startsWith
+]]>
+</system-out>
+</testcase>
+<testcase name="Product Section Testing › Search Product" classname="product.spec.ts" time="4.096">
+<system-out>
+<![CDATA[Navigated to: https://automationexercise.com/
+ Clicked on: element
+Verify URL after clicking Products link
+ Passed - actual: "https://automationexercise.com/products" | expected: "/products" | type: endsWith
+ element is visible as expected
+Typed "Winter Top" into input
+ Clicked on: element
+Verify text [exact]: "SEARCHED PRODUCTS"
+ Passed - actual: "SEARCHED PRODUCTS" | expected: "SEARCHED PRODUCTS" | type: exact
+ Found 1 elements:
+ Item 1: "Winter Top"
+Search Result Titles: [ [32m'Winter Top'[39m ]
+]]>
+</system-out>
+</testcase>
+<testcase name="Product Section Testing › Verify Subscription in home page" classname="product.spec.ts" time="2.049">
+<system-out>
+<![CDATA[Navigated to: https://automationexercise.com/
+Verify text [exact]: "SUBSCRIPTION"
+ Passed - actual: "SUBSCRIPTION" | expected: "SUBSCRIPTION" | type: exact
+Typed "test@example.com" into input
+ Clicked on: element
+ element is visible as expected
+Verify text [exact]: "You have been successfully subscribed!"
+ Passed - actual: "You have been successfully subscribed!" | expected: "You have been successfully subscribed!" | type: exact
+]]>
+</system-out>
+</testcase>
+<testcase name="Product Section Testing › Verify Subscription in Cart page" classname="product.spec.ts" time="3.371">
+<system-out>
+<![CDATA[Navigated to: https://automationexercise.com/
+ Clicked on: element
+Verify URL after clicking Cart button
+ Passed - actual: "https://automationexercise.com/view_cart" | expected: "/view_cart" | type: endsWith
+Verify text [exact]: "SUBSCRIPTION"
+ Passed - actual: "SUBSCRIPTION" | expected: "SUBSCRIPTION" | type: exact
+Typed "test@example.com" into input
+ Clicked on: element
+ element is visible as expected
+Verify text [exact]: "You have been successfully subscribed!"
+ Passed - actual: "You have been successfully subscribed!" | expected: "You have been successfully subscribed!" | type: exact
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

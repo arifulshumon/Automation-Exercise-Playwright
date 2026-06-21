@@ -1,0 +1,15 @@
+Navigated to: https://automationexercise.com/
+ Clicked on: Contact Us Btn
+Verify form title is correct
+ Passed - actual: "GET IN TOUCH" | expected: "GET IN TOUCH" | type: exact
+Typed "Test User" into input
+Typed "testuser@example.com" into input
+Typed "Test Subject" into input
+Typed "This is a test message." into input
+ Uploaded 1 file(s) to: file input
+   📎 File 1: D:\SQA\playwright_test\Playwright-demo-prac-AI\text-data.txt
+ Clicked on: Submit Btn
+Waiting for alert to be handled...
+ Wait complete: 2000ms
+Verify success message is displayed
+ Failed - actual: "" | expected: "Success! Your details have been submitted successfully." | type: exact

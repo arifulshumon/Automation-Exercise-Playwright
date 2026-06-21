@@ -22,7 +22,13 @@ export default defineConfig({
   /* Opt out of parallel tests on CI. */
   workers: process.env.CI ? 1 : undefined,
   /* Reporter to use. See https://playwright.dev/docs/test-reporters */
-  reporter: [["line"], ["allure-playwright"]],
+  reporter: [
+    ["line"], 
+    ['list'],
+    ['json',{outputFile: 'json-test-report.json'}],
+    ['junit',{outputFile: 'junit-test-report.xml'}],
+    ['allure-playwright'],
+  ],
   timeout: 120000,
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: {

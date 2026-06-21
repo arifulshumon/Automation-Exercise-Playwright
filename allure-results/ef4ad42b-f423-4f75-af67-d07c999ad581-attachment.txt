@@ -1,0 +1,12 @@
+Navigated to: https://automationexercise.com/
+ Clicked on:  Signup / Login
+Verify form title is correct
+ Passed - actual: "New User Signup!" | expected: "New User Signup!" | type: exact
+Typed "Arif Shumon" into input
+Typed "arif1234@example.com" into input
+ Clicked on: Signup Btn
+Verify form title is correct
+ Passed - actual: "ENTER ACCOUNT INFORMATION" | expected: "ENTER ACCOUNT INFORMATION" | type: exact
+ Clicked on: element
+Typed "password1234" into input
+ Failed to select option "04" in: dropdown
